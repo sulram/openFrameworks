@@ -2,41 +2,35 @@
 	"version": "0.2.0",
 	"configurations": [
 		{
-			"name": "C++ Launch (Debug)",
-			"type": "lldb",
+			"name": "🐞 Debug (Windows / cppvsdbg)",
+			"type": "cppvsdbg",
 			"request": "launch",
-			"program": "${workspaceFolder}/bin/${workspaceFolderBasename}_debug",
+			"program": "${workspaceFolder}/build/x86_64-pc-windows-msvc_Release/${workspaceFolderBasename}.exe",
 			"args": [],
-			"cwd": "${workspaceFolder}",
-			"stopOnEntry": false,
-			"preLaunchTask": "Build DEBUG"
+			"cwd": "${workspaceFolder}/bin",
+			"stopAtEntry": false,
+			"console": "integratedTerminal",
+			"preLaunchTask": "🔨 Build (chalet build)"
 		},
 		{
-			"name": "C++ Launch (macOS Debug)",
+			"name": "🐞 Debug (macOS / lldb)",
 			"type": "lldb",
 			"request": "launch",
-			"program": "${workspaceFolder}/bin/${workspaceFolderBasename}_debug.app/Contents/MacOS/${workspaceFolderBasename}_debug",
+			"program": "${workspaceFolder}/build/arm64-apple-darwin_Debug/${workspaceFolderBasename}",
 			"args": [],
-			"cwd": "${workspaceFolder}",
+			"cwd": "${workspaceFolder}/bin",
 			"stopOnEntry": false,
-			"preLaunchTask": "Build DEBUG"
+			"preLaunchTask": "🔨 Build DEBUG"
 		},
 		{
-			"name": "C++ Launch (Windows Debug)",
+			"name": "🐞 Debug (Linux / lldb)",
 			"type": "lldb",
 			"request": "launch",
-			"program": "${workspaceFolder}/bin/${workspaceFolderBasename}_debug.exe",
+			"program": "${workspaceFolder}/build/x86_64-pc-linux-gnu_Debug/${workspaceFolderBasename}",
 			"args": [],
-			"cwd": "${workspaceFolder}",
+			"cwd": "${workspaceFolder}/bin",
 			"stopOnEntry": false,
-			"preLaunchTask": "Build DEBUG"
-		},
-		{
-			"name": "C++ Attach",
-			"type": "lldb",
-			"request": "attach",
-			"program": "${workspaceFolder}/bin/${workspaceFolderBasename}_debug",
-			"pid": "${command:pickMyProcess}"
+			"preLaunchTask": "🔨 Build DEBUG"
 		}
 	]
 }

@@ -1,21 +1,5 @@
 {
 	"version": "2.0.0",
-	"windows": {
-		"options": {
-			"shell": {
-				"executable": "C:\\msys64\\msys2_shell.cmd",
-				"args": [
-					"-defterm",
-					"-mingw64",
-					"-no-start",
-					"-here",
-					"-shell",
-					"bash",
-					"-c"
-				]
-			}
-		}
-	},
 	"problemMatcher": {
 		"owner": "cpp",
 		"fileLocation": ["relative", "${workspaceFolder}"],
@@ -37,7 +21,17 @@
 		{
 			"type": "shell",
 			"label": "▶️ Run (chalet buildrun)",
-			"command": "chalet buildrun",
+			"command": "chalet buildrun --configuration Release",
+			"problemMatcher": [],
+			"presentation": {
+				"reveal": "always",
+				"panel": "shared"
+			}
+		},
+		{
+			"type": "shell",
+			"label": "🔨 Build (chalet build)",
+			"command": "chalet build --configuration Release",
 			"problemMatcher": [],
 			"presentation": {
 				"reveal": "always",
@@ -50,8 +44,8 @@
 		},
 		{
 			"type": "shell",
-			"label": "💾 Gen (ofgen templates=chalet)",
-			"command": "ofgen templates=chalet",
+			"label": "💾 Gen (ofgen templates=chalet,vscode)",
+			"command": "ofgen templates=chalet,vscode",
 			"problemMatcher": [],
 			"presentation": {
 				"reveal": "always",
@@ -70,8 +64,18 @@
 		},
 		{
 			"type": "shell",
-			"label": "💾 ▶️ Gen Run (ofgen templates=chalet buildrun)",
-			"command": "ofgen templates=chalet buildrun",
+			"label": "💾 ▶️ Gen Run (ofgen templates=chalet,vscode buildrun)",
+			"command": "ofgen templates=chalet,vscode buildrun",
+			"problemMatcher": [],
+			"presentation": {
+				"reveal": "always",
+				"panel": "shared"
+			}
+		},
+		{
+			"type": "shell",
+			"label": "📦 Bundle (chalet bundle)",
+			"command": "chalet bundle",
 			"problemMatcher": [],
 			"presentation": {
 				"reveal": "always",

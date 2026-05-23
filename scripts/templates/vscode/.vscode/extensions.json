@@ -1,3 +1,6 @@
 {
-	"recommendations": ["vadimcn.vscode-lldb"]
+	"recommendations": [
+		"ms-vscode.cpptools",
+		"vadimcn.vscode-lldb"
+	]
 }
